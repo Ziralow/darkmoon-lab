@@ -28,3 +28,7 @@ Arrêt : `docker compose down`.
 - [ANSSI — Administration sécurisée des SI reposant sur Active Directory](https://messervices.cyber.gouv.fr/guides/recommandations-pour-ladministration-securisee-des-si-reposant-sur-ad)
 - [Microsoft Learn — Stratégie d’audit avancée](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration)
 - [Microsoft Learn — Stratégie de groupe résultante](https://learn.microsoft.com/en-us/powershell/module/grouppolicy/get-gpresultantsetofpolicy)
+
+## Infrastructure Samba AD
+
+Le [guide VMware](vm/README.md) décrit le provisionnement du domaine et du serveur de fichiers. Le service Docker continue de distribuer les pièces fictives du CTF pendant la mise en place de l’infrastructure.
