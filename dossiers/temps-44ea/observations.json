@@ -1,0 +1,12 @@
+[
+  {
+    "host": "FS-01",
+    "event": "ticket-observe",
+    "displayed_time": "09:30:02"
+  },
+  {
+    "host": "FS-01",
+    "event": "ouverture",
+    "displayed_time": "09:30:20"
+  }
+]

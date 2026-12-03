@@ -1,0 +1,17 @@
+[
+  {
+    "resource": "TICKETS",
+    "principal": "DL-Tickets",
+    "right": "lecture"
+  },
+  {
+    "resource": "FIN-ARCHIVES",
+    "principal": "DL-Finance",
+    "right": "lecture"
+  },
+  {
+    "resource": "TECH-ARCHIVES",
+    "principal": "DL-Archives-Tech",
+    "right": "ecriture"
+  }
+]

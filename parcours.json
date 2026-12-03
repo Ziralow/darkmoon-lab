@@ -1,0 +1,81 @@
+{
+  "depart": {
+    "flag": "collecte-attribuee",
+    "sha256": "f9bf4ae05043b352dccb55b61b01ddf439d186b4b7241d84e5ecd723c343ca99",
+    "next": [
+      "identites-82d4"
+    ]
+  },
+  "identites-82d4": {
+    "flag": "changement-reconstitue",
+    "sha256": "bb38d718f846d53bf9a8ae24383ff4139d63f141fb2ed0b1d13b092f51b399dd",
+    "next": [
+      "droits-a3f7"
+    ]
+  },
+  "droits-a3f7": {
+    "flag": "droit-transitif",
+    "sha256": "8900ef341239d8089787bd1e46f2b7705b48490bb565bcb5c89d71bae6fb870b",
+    "next": [
+      "gpo-77c1"
+    ]
+  },
+  "gpo-77c1": {
+    "flag": "application-confirmee",
+    "sha256": "cebf730b79e7b20814e5833152c68e31ba5434f12a18de3e9c5430b6e79e8888",
+    "next": [
+      "temps-44ea"
+    ]
+  },
+  "temps-44ea": {
+    "flag": "chronologie-normalisee",
+    "sha256": "c0a7627d29f6f4f36e6e28d3e2d00d9bba8503ddfb3c983d1bd80e584f5f13d8",
+    "next": [
+      "acces-d6e3",
+      "bonus-audit-106f"
+    ]
+  },
+  "acces-d6e3": {
+    "flag": "acces-etabli",
+    "sha256": "0eff9c0f8e99840f3b5e2f38d5634fdf1ba1009a25557fb4ba94cc2919f3e212",
+    "next": [
+      "correctif-068b"
+    ]
+  },
+  "correctif-068b": {
+    "flag": "moindre-privilege",
+    "sha256": "53b3e4c7806f95e07b573b9c7505e9ab2b04f4f859d7be8af544f71fe5feab6f",
+    "next": [
+      "cloture-e43a",
+      "bonus-gpo-b621"
+    ]
+  },
+  "cloture-e43a": {
+    "flag": "perimetre-justifie",
+    "sha256": "8c125a1284df8a030a08307b84c18878c7475e9301db3f3efd9bf469bfe7dbd0",
+    "next": [
+      "bonus-controle-f9c2",
+      "bonus-preuve-65e0"
+    ]
+  },
+  "bonus-audit-106f": {
+    "flag": "lacune-de-collecte",
+    "sha256": "6aeb9f4d0ae7f90e502776ef44a10a44d9e82c346ee452b1e3fe40062f4ae761",
+    "next": []
+  },
+  "bonus-gpo-b621": {
+    "flag": "regression-evitee",
+    "sha256": "b85b54667acd1aa2a82f01ad8ea732ef231799792ed6ea6f0801a6684ce719e8",
+    "next": []
+  },
+  "bonus-controle-f9c2": {
+    "flag": "exception-non-conforme",
+    "sha256": "a849169ed8f6c7027cce2ee42c933a6717b01335c603e4913a25304b844c7d9e",
+    "next": []
+  },
+  "bonus-preuve-65e0": {
+    "flag": "preuve-reconciliee",
+    "sha256": "7ea1314020a98c4389f9a7d1b68baf8e0d913c78c0c855c2ddc792ffeb23cac6",
+    "next": []
+  }
+}

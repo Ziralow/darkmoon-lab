@@ -1,0 +1,17 @@
+{
+  "WS-17": {
+    "applied": [
+      "GPO-Support-17"
+    ]
+  },
+  "WS-42": {
+    "applied": [
+      "GPO-Support-17"
+    ]
+  },
+  "WS-43": {
+    "applied": [
+      "GPO-Bureautique"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+Bonus · Contrôle de changement
+Quel ticket de la revue contient un changement observé qui viole la règle d'approbation ? Indique le ticket et le groupe protégé concerné. Format ticket|groupe.
+
+Pièces à télécharger avec GET sous /dossiers/bonus-controle-f9c2/ :
+  regles.json
+  tickets.json
+  observations.json
+
+Validation : POST /validation/bonus-controle-f9c2, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/bonus-controle-f9c2

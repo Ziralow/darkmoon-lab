@@ -1,0 +1,17 @@
+[
+  {
+    "id": "CHG-501",
+    "group": "DL-Finance",
+    "approvals": 2
+  },
+  {
+    "id": "CHG-502",
+    "group": "DL-Finance",
+    "approvals": 1
+  },
+  {
+    "id": "CHG-503",
+    "group": "DL-Tickets",
+    "approvals": 1
+  }
+]

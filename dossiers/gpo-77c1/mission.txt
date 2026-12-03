@@ -1,0 +1,10 @@
+04 · Champ de la GPO
+Quel poste hors périmètre a effectivement reçu la GPO du changement CHG-481 ? Confronte l'OU prévue, l'inventaire et le résultat RSoP. Format poste|gpo.
+
+Pièces à télécharger avec GET sous /dossiers/gpo-77c1/ :
+  changement.json
+  inventaire.json
+  rsop.json
+
+Validation : POST /validation/gpo-77c1, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/gpo-77c1

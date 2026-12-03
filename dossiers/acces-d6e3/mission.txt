@@ -1,0 +1,10 @@
+06 · Accès confirmé
+Quel document a fait l'objet d'une lecture confirmée depuis la session de Nora ? Distingue ticket émis, demande refusée et lecture confirmée. L'identifiant de session est local à l'hôte qui le journalise. Format compte|partage|fichier.
+
+Pièces à télécharger avec GET sous /dossiers/acces-d6e3/ :
+  dc.json
+  fs.json
+  lecture.json
+
+Validation : POST /validation/acces-d6e3, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/acces-d6e3

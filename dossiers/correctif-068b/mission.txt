@@ -1,0 +1,10 @@
+07 · Correction
+Compare les appartenances avant et après correction. Donne le lien retiré et la ressource que Nora peut toujours lire selon les vérifications. Format groupe-enfant>groupe-parent|ressource.
+
+Pièces à télécharger avec GET sous /dossiers/correctif-068b/ :
+  avant.json
+  apres.json
+  verifications.json
+
+Validation : POST /validation/correctif-068b, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/correctif-068b

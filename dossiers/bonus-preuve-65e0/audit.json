@@ -1,0 +1,16 @@
+[
+  {
+    "id": "AUD-41",
+    "host": "FS-01",
+    "logon_id": "0x1af",
+    "file": "rapport-t4.csv",
+    "result": "read_confirmed"
+  },
+  {
+    "id": "AUD-42",
+    "host": "FS-02",
+    "logon_id": "0x1af",
+    "file": "rapport-t4.csv",
+    "result": "denied"
+  }
+]

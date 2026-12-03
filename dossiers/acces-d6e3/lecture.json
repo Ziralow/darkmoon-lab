@@ -1,0 +1,23 @@
+[
+  {
+    "host": "FS-01",
+    "logon_id": "0x1af",
+    "share": "FIN-ARCHIVES",
+    "file": "budget.csv",
+    "outcome": "denied"
+  },
+  {
+    "host": "FS-01",
+    "logon_id": "0x1b0",
+    "share": "FIN-ARCHIVES",
+    "file": "etat.csv",
+    "outcome": "read_confirmed"
+  },
+  {
+    "host": "FS-01",
+    "logon_id": "0x1af",
+    "share": "FIN-ARCHIVES",
+    "file": "rapport-t4.csv",
+    "outcome": "read_confirmed"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "lot": "LOT-902",
+    "host": "WS-17",
+    "utc": "09:56",
+    "etat": "incomplete"
+  },
+  {
+    "lot": "LOT-903",
+    "host": "WS-17",
+    "utc": "09:58",
+    "etat": "validee"
+  },
+  {
+    "lot": "LOT-904",
+    "host": "WS-71",
+    "utc": "09:58",
+    "etat": "validee"
+  }
+]

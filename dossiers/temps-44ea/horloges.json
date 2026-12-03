@@ -1,0 +1,12 @@
+[
+  {
+    "host": "DC-01",
+    "displayed_time": "09:55:00",
+    "reference_utc": "09:55:00"
+  },
+  {
+    "host": "FS-01",
+    "displayed_time": "09:56:40",
+    "reference_utc": "09:55:00"
+  }
+]

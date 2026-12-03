@@ -1,0 +1,14 @@
+[
+  {
+    "id": "REP-02",
+    "host": "FS-02",
+    "logon_id": "0x1af",
+    "file": "rapport-t4.csv"
+  },
+  {
+    "id": "REP-03",
+    "host": "FS-01",
+    "logon_id": "0x1af",
+    "file": "rapport-t4.csv"
+  }
+]

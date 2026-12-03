@@ -1,0 +1,10 @@
+03 · Droits effectifs
+Nora a été ajoutée à GG-Support. En suivant les appartenances transitives et les ACL explicites, retrouve le groupe, la ressource et le droit effectif hors périmètre. Dans ce modèle simplifié, les ACL listées sont les seules applicables. Format groupe|ressource|droit.
+
+Pièces à télécharger avec GET sous /dossiers/droits-a3f7/ :
+  groupes.json
+  acl.json
+  perimetre.json
+
+Validation : POST /validation/droits-a3f7, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/droits-a3f7

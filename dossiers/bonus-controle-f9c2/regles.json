@@ -1,0 +1,8 @@
+{
+  "DL-Finance": {
+    "minimum_approvals": 2
+  },
+  "DL-Tickets": {
+    "minimum_approvals": 1
+  }
+}

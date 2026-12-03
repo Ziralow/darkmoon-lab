@@ -1,0 +1,10 @@
+01 · Départ
+Le poste du support concerné par INC-204 a remis une collecte validée juste avant 10 h UTC. Retrouve le poste et le lot en reliant le ticket à l'inventaire, puis à la collecte. Format poste|lot.
+
+Pièces à télécharger avec GET sous /dossiers/depart/ :
+  ticket.json
+  inventaire.json
+  collectes.json
+
+Validation : POST /validation/depart, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/depart

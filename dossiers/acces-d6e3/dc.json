@@ -1,0 +1,10 @@
+[
+  {
+    "event_id": 4769,
+    "utc": "2027-02-11T09:28:22Z",
+    "host": "DC-01",
+    "account": "nora",
+    "service": "cifs/FS-01",
+    "status": "success"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "FS-01": {
+    "collecte": "AUDIT-FS-01",
+    "etat": "validee"
+  },
+  "FS-02": {
+    "collecte": "AUDIT-FS-02",
+    "etat": "manquante"
+  }
+}

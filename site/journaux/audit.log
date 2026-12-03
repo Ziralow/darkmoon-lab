@@ -1,6 +1,0 @@
-2026-12-03T09:10:03Z event=session.started actor=iris session_id=s-8c12
-2026-12-03T09:13:24Z event=session.started actor=nora session_id=s-43b7
-2026-12-03T09:14:08Z event=config.updated actor=nora session_id=s-43b7 key=session_timeout_minutes old=15 new=120
-2026-12-03T09:15:13Z event=session.started actor=malik session_id=s-501e
-2026-12-03T09:16:07Z event=config.updated actor=malik session_id=s-501e key=dashboard_theme old=light new=dark
-2026-12-03T09:18:42Z event=session.ended actor=nora session_id=s-43b7

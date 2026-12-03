@@ -1,25 +1,30 @@
-# Darkmoon Lab
+# CTF Active Directory — Qui a obtenu les droits ?
 
-Mini-lab de cybersécurité ESI2-CIR, année 2026–2027.
-
-Après plusieurs échecs de connexion, une connexion réussit et un paramètre du service est modifié. À partir de journaux HTTP et d’audit fictifs, le participant doit identifier le compte concerné, l’heure de la connexion réussie et le paramètre modifié.
+Mini-lab ESI2-CIR 2026–2027. Une modification autorisée des droits du support déclenche une alerte dans le domaine fictif Aurore. Reconstitue le changement, mesure ses effets et vérifie les correctifs à partir des pièces fournies.
 
 ## Lancer le lab
 
-Démarre Docker Desktop, puis exécute ces commandes dans un terminal.
+Depuis le dépôt, avec Docker Desktop démarré :
 
-```bash
-git clone https://github.com/Ziralow/darkmoon-lab.git
-cd darkmoon-lab
+```sh
 docker compose up -d --build
+curl -fsS http://127.0.0.1:8765/
 ```
 
-Ouvre [la page du lab](http://127.0.0.1:8765). Elle donne les consignes et permet de télécharger les journaux. Le port est publié sur l’interface locale de ton poste.
+Sous Windows, utilise `curl.exe` si ton shell redirige `curl` vers PowerShell. Le port 8765 est accessible sur la boucle locale.
 
-Pour arrêter le lab, exécute `docker compose down` dans le même dossier.
+## Jouer au terminal
 
-## Présentation orale
+Suis l'adresse indiquée par le service. Chaque mission fournit ses pièces et le format attendu. Envoie ta réponse avec `curl --data-binary`, ce qui déclenche un POST. Une réponse correcte renvoie un flag et les adresses disponibles pour la suite. Conserve les flags et les lignes ou champs qui les justifient.
 
-Explique ce que chaque journal enregistre, puis montre comment l’identifiant de session relie la connexion à la modification de configuration. Termine par une mesure défensive, par exemple une alerte sur plusieurs échecs suivis d’une connexion réussie pour le même compte.
+Le parcours comprend **8 épreuves principales et 4 bonus**. `curl` suffit pour récupérer les pièces. `jq`, `rg` ou `ConvertFrom-Json` dans PowerShell facilitent le recoupement des données. Dans le cadre d'un test à l'aveugle, joue à partir de la seule URL et garde le code du serveur fermé.
 
-DarkMoon Community v1.7.0 sert de référence pour discuter de la vérification des preuves dans un rapport de sécurité automatisé. Le conteneur du lab sert uniquement la page et les journaux de l’exercice. [Notes de version de DarkMoon](https://github.com/ASCIT31/Dark-Moon/releases/tag/v1.7.0)
+Les pièces sont des exports fictifs simplifiés. Le serveur distribue des fichiers et valide les réponses. Les données AD s'analysent hors ligne.
+
+Arrêt : `docker compose down`.
+
+## Références techniques
+
+- [ANSSI — Administration sécurisée des SI reposant sur Active Directory](https://messervices.cyber.gouv.fr/guides/recommandations-pour-ladministration-securisee-des-si-reposant-sur-ad)
+- [Microsoft Learn — Stratégie d’audit avancée](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration)
+- [Microsoft Learn — Stratégie de groupe résultante](https://learn.microsoft.com/en-us/powershell/module/grouppolicy/get-gpresultantsetofpolicy)

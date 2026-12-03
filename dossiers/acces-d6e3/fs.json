@@ -1,0 +1,18 @@
+[
+  {
+    "event_id": 4624,
+    "utc": "2027-02-11T09:28:40Z",
+    "host": "FS-01",
+    "account": "nora",
+    "logon_id": "0x1af",
+    "source": "WS-42"
+  },
+  {
+    "event_id": 4624,
+    "utc": "2027-02-11T09:28:41Z",
+    "host": "FS-01",
+    "account": "malik",
+    "logon_id": "0x1b0",
+    "source": "WS-43"
+  }
+]

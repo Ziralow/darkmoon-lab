@@ -2,4 +2,5 @@ services:
   lab:
     build: .
     ports:
-      - "127.0.0.1:8765:80"
+      - "127.0.0.1:8765:8080"
+    read_only: true

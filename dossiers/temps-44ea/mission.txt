@@ -1,0 +1,9 @@
+05 · Chronologie
+Un collecteur a exporté l'heure indiquée par chaque hôte en supposant qu'elle correspondait à UTC. Identifie l'hôte dont l'horloge avance et ramène ses événements ticket-observe et ouverture à l'heure UTC. Format hote|hh:mm:ss_ticket|hh:mm:ss_ouverture.
+
+Pièces à télécharger avec GET sous /dossiers/temps-44ea/ :
+  horloges.json
+  observations.json
+
+Validation : POST /validation/temps-44ea, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/temps-44ea

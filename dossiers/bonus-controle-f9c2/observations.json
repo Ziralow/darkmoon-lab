@@ -1,0 +1,14 @@
+[
+  {
+    "ticket": "CHG-501",
+    "applied": false
+  },
+  {
+    "ticket": "CHG-502",
+    "applied": true
+  },
+  {
+    "ticket": "CHG-503",
+    "applied": true
+  }
+]

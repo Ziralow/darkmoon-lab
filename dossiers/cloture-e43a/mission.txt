@@ -1,0 +1,10 @@
+08 · Clôture
+Un résumé annonce deux fichiers lus sur deux serveurs. D'après les pièces de synthèse, indique l'incident, le nombre de lectures de fichiers confirmées et la référence de la collecte qui manque pour conclure sur l'autre serveur. Format incident|nombre|collecte.
+
+Pièces à télécharger avec GET sous /dossiers/cloture-e43a/ :
+  resume.json
+  preuves.json
+  registre.json
+
+Validation : POST /validation/cloture-e43a, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/cloture-e43a

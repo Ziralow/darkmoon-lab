@@ -1,0 +1,9 @@
+Bonus · Régression GPO
+Après correction, détermine quel poste a perdu la GPO en trop et quel poste a conservé la GPO légitime. Format poste-retire|poste-conserve.
+
+Pièces à télécharger avec GET sous /dossiers/bonus-gpo-b621/ :
+  avant.json
+  apres.json
+
+Validation : POST /validation/bonus-gpo-b621, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/bonus-gpo-b621

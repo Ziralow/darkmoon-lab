@@ -1,0 +1,12 @@
+{
+  "GG-Support": [
+    "DL-Tickets",
+    "GG-Services"
+  ],
+  "GG-Services": [
+    "DL-Finance"
+  ],
+  "GG-Inventaire": [
+    "DL-Archives-Tech"
+  ]
+}

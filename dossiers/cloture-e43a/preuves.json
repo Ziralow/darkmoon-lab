@@ -1,0 +1,11 @@
+[
+  {
+    "host": "FS-01",
+    "kind": "file_read",
+    "file": "rapport-t4.csv"
+  },
+  {
+    "host": "FS-02",
+    "kind": "kerberos_ticket"
+  }
+]

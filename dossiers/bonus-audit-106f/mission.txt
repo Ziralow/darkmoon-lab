@@ -1,0 +1,8 @@
+Bonus · Lacune
+Le signal vous intéresse entre 09:28 et 09:32 UTC. Quel serveur de fichiers a une lacune qui couvre cet intervalle ? Donne l'intégralité de la lacune constatée. Format hote|hh:mm_debut|hh:mm_fin.
+
+Pièces à télécharger avec GET sous /dossiers/bonus-audit-106f/ :
+  collecte.json
+
+Validation : POST /validation/bonus-audit-106f, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/bonus-audit-106f

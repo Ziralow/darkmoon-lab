@@ -1,0 +1,12 @@
+[
+  {
+    "account": "nora",
+    "resource": "FIN-ARCHIVES",
+    "result": "denied"
+  },
+  {
+    "account": "nora",
+    "resource": "TICKETS",
+    "result": "allowed"
+  }
+]

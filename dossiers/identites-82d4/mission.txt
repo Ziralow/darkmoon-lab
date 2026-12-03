@@ -1,0 +1,10 @@
+02 · Identités
+Retrouve dans LOT-903 le compte ajouté au groupe prévu par le ticket, ainsi que l'opérateur qui a effectué le changement. Les SID de cet exercice sont fictifs. Format compte|groupe|operateur.
+
+Pièces à télécharger avec GET sous /dossiers/identites-82d4/ :
+  ticket.json
+  annuaire.json
+  securite.json
+
+Validation : POST /validation/identites-82d4, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/identites-82d4

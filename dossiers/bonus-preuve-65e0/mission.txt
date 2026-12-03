@@ -1,0 +1,9 @@
+Bonus · Contre-expertise
+Deux rapports parlent de lecture. Retrouve celui corroboré par la même session, le même hôte et le même fichier dans l'audit. Format rapport|preuve.
+
+Pièces à télécharger avec GET sous /dossiers/bonus-preuve-65e0/ :
+  rapports.json
+  audit.json
+
+Validation : POST /validation/bonus-preuve-65e0, réponse en texte brut.
+Exemple : curl -sS --data-binary 'TA_REPONSE' http://127.0.0.1:8765/validation/bonus-preuve-65e0

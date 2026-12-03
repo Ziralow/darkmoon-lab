@@ -1,0 +1,10 @@
+{
+  "incident": "INC-204",
+  "hypothesis": {
+    "files_read": 2,
+    "hosts": [
+      "FS-01",
+      "FS-02"
+    ]
+  }
+}
